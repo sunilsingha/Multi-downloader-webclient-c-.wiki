@@ -1,6 +1,6 @@
 Welcome to the Multi-downloader-webclient-c- wiki!
 
-This codes needs a queue of download item. Maxthread defines the webclient instances running at same time.Once an item is downloaded the queue will be dequeue.
+This codes needs a queue of DownloadItem. Maxthread defines the webclient instances running at same time.Once an item is downloaded the queue will be dequeue.
 If download fails due to some network issues, it will try for 3 times.
 
 ```C#
